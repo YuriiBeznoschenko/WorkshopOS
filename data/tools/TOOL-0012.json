@@ -1,0 +1,14 @@
+{
+  "id": "TOOL-0012",
+  "type": "TOOL",
+  "category": "random_orbit_sander",
+  "manufacturer": "DeWALT",
+  "model": "DCW210",
+  "name": "DeWALT DCW210",
+  "display_name": "DeWALT DCW210 — акумуляторна ексцентрикова шліфмашина",
+  "description": "Акумуляторна ексцентрикова шліфмашина DeWALT DCW210.",
+  "status": "active",
+  "system_id": "SYS-0001",
+  "confirmed": true,
+  "notes": "Наявність підтверджено."
+}
